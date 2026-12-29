@@ -1,0 +1,18 @@
+path: .
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+
+names:
+  0: basketball
+  1: sports ball
+
+roboflow:
+  workspace: basketball-alpai
+  project: basketball-d3owj
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/basketball-alpai/basketball-d3owj/dataset/6

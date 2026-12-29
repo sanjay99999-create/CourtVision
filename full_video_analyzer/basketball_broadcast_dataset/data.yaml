@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Ball', 'Made Basket']
+
+roboflow:
+  workspace: basketball-w376e
+  project: basketball-broadcast
+  version: 24
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/basketball-w376e/basketball-broadcast/dataset/24

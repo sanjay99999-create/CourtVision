@@ -1,0 +1,84 @@
+{
+    "stage": "COURTVISION_PART_B_SHOT_ANALYTICS_V1",
+    "inputs": {
+        "trajectory_csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_partB_v1.csv",
+        "shot_detection_json": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/shot_detection_partB_v2.json",
+        "make_miss_json": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/make_miss_partB_v2.json"
+    },
+    "fps": 59.94,
+    "shot_detection": {
+        "shot_detected": true,
+        "confidence": "HIGH",
+        "confidence_score": 0.875,
+        "reason": "AUTHENTICATED_REAL_TRAJECTORY_HAS_RISE_APEX_FALL_PATTERN_WITH_TRAJECTORY_QUALITY_AWARE_CONFIDENCE"
+    },
+    "make_miss": {
+        "result": "UNKNOWN",
+        "confidence": 0.0,
+        "reason": "UNKNOWN"
+    },
+    "trajectory_fit": {
+        "y_r2": 0.5474,
+        "y_rmse": 23.955,
+        "x_rmse": 4.667,
+        "fit_quality_score": 0.5,
+        "fit_quality_reason": "WEAK_TO_MODERATE_PARABOLIC_FIT"
+    },
+    "analytics": {
+        "real_observations": 70,
+        "start_frame": 3090,
+        "end_frame": 3164,
+        "frame_span": 74,
+        "possible_frames_in_span": 75,
+        "observation_coverage": 0.9333333333333333,
+        "flight_time_seconds": 1.234567901234568,
+        "start_x": 688.425,
+        "start_y": 364.664,
+        "end_x": 694.888,
+        "end_y": 329.278,
+        "apex_frame": 3117,
+        "apex_x": 694.921,
+        "apex_y": 272.202,
+        "pre_apex_real_observations": 25,
+        "post_apex_real_observations": 46,
+        "horizontal_displacement_px": 6.463000000000079,
+        "signed_horizontal_displacement_px": 6.463000000000079,
+        "signed_vertical_displacement_px": -35.38599999999997,
+        "straight_line_displacement_px": 35.971368683996424,
+        "vertical_rise_px": 92.46199999999999,
+        "vertical_fall_px": 57.07600000000002,
+        "total_observed_path_distance_px": 318.0846182590103,
+        "average_speed_px_per_frame": 4.110318184078258,
+        "median_speed_px_per_frame": 3.8081218467901263,
+        "min_speed_px_per_frame": 0.11108555261592838,
+        "max_speed_px_per_frame": 42.296530590581575,
+        "average_speed_px_per_second": 246.37247195365077,
+        "max_speed_px_per_second": 2535.2540435994597,
+        "average_vx_px_per_frame": 0.08733783783783891,
+        "average_vy_px_per_frame": -0.47818918918918873,
+        "max_frame_gap": 3,
+        "mean_frame_gap": 1.0724637681159421,
+        "vertical_direction_reversals": 2
+    },
+    "cross_stage_consistency": {
+        "start_frame_matches": true,
+        "end_frame_matches": true,
+        "apex_frame_matches": true,
+        "observation_count_matches": true,
+        "all_core_fields_match": true
+    },
+    "physical_units_available": false,
+    "interpretation": "SCREEN_SPACE_ANALYTICS_ONLY_NO_COURT_CALIBRATION",
+    "evidence_contract": {
+        "real_trajectory_observations_only": true,
+        "synthetic_points_created": false,
+        "interpolation_created": false,
+        "prediction_created": false,
+        "kalman_points_created": false,
+        "trajectory_mutated": false,
+        "make_miss_reinferred": false,
+        "court_calibration_used": false,
+        "real_world_distance_claimed": false,
+        "real_world_velocity_claimed": false
+    }
+}

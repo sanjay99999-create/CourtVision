@@ -1,0 +1,58 @@
+{
+  "courtvision_version": "MAKE_MISS_V1",
+  "shot_detection": {
+    "courtvision_version": "SHOT_DETECTION_V1",
+    "input": {
+      "csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_v69_fixed_points.csv"
+    },
+    "trajectory": {
+      "start": 225,
+      "end": 251,
+      "apex": 235,
+      "contact_frame": 248.571,
+      "points": 26,
+      "direction": "UP_THEN_DOWN"
+    },
+    "shot": {
+      "shot_id": 1,
+      "detected": true,
+      "confidence": "HIGH",
+      "rim_contact_established": true,
+      "post_contact_identity_authenticated": true,
+      "result": "UNKNOWN",
+      "reason": "Validated V69 trajectory contains a coherent up-then-down flight, established rim contact, and authenticated post-contact ball identity."
+    },
+    "integrity": {
+      "trajectory_modified": false,
+      "synthetic_points_created": false,
+      "post_contact_evidence_only": true
+    }
+  },
+  "v69_evidence": {
+    "post_contact_identity_authenticated": false,
+    "post_ball_observed": false,
+    "post_event_observed": false,
+    "temporal_response_observed": false,
+    "rim_contact_established": true,
+    "identity_score": null,
+    "post_motion_score": 0.45,
+    "authentication_score": null,
+    "appearance_continuity": 0.998,
+    "radius_stability": 0.745,
+    "response_score": 0.742,
+    "subframe_score": 0.992
+  },
+  "decision": {
+    "result": "UNKNOWN",
+    "confidence": "LOW",
+    "score": 0.0,
+    "reason": "POST_CONTACT_BALL_NOT_AUTHENTICATED"
+  },
+  "integrity": {
+    "trajectory_modified": false,
+    "synthetic_points_created": false,
+    "shot_detection_modified": false,
+    "v69_modified": false,
+    "hoop_passage_proven": false
+  }
+}

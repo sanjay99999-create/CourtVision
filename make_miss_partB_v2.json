@@ -1,0 +1,108 @@
+{
+    "stage": "COURTVISION_PART_B_MAKE_MISS_V2",
+    "video": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/basketball_partB.mp4",
+    "trajectory_csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_partB_v1.csv",
+    "shot_detection_json": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/shot_detection_partB_v2.json",
+    "detection_csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/detection_partB_v2.csv",
+    "video_metadata": {
+        "fps": 59.94005994005994,
+        "width": 1280,
+        "height": 720,
+        "frames": 5303
+    },
+    "trajectory": {
+        "real_observations": 70,
+        "start_frame": 3090,
+        "end_frame": 3164,
+        "apex_frame": 3117,
+        "max_frame_gap": 3,
+        "track_id": 244,
+        "all_real_observations": true
+    },
+    "shot_detection": {
+        "shot_detected": true,
+        "confidence": "HIGH",
+        "confidence_score": 0.875,
+        "reason": "AUTHENTICATED_REAL_TRAJECTORY_HAS_RISE_APEX_FALL_PATTERN_WITH_TRAJECTORY_QUALITY_AWARE_CONFIDENCE"
+    },
+    "scene_continuity": {
+        "first_scene_cut_frame": 3165,
+        "same_scene_end_frame": 3164,
+        "same_scene_post_frames": 0,
+        "checked_until_frame": 3165,
+        "metrics": [
+            {
+                "from_frame": 3164,
+                "to_frame": 3165,
+                "mean_abs_diff": 76.257,
+                "hist_correlation": 0.159,
+                "scene_cut": true
+            }
+        ],
+        "reason": "BROADCAST_SCENE_CUT_DETECTED"
+    },
+    "post_shot_continuation": {
+        "source": "detection_partB_v2.csv YOLO rows only",
+        "window_start_frame": 3165,
+        "window_end_frame": 3344,
+        "full_window_candidate_rows": 58,
+        "full_window_candidate_frames": 43,
+        "same_scene_candidate_rows": 0,
+        "same_scene_candidate_frames": 0,
+        "linked_real_observations": 0,
+        "linked_start_frame": null,
+        "linked_end_frame": null,
+        "linked_frame_span": 0,
+        "linked_points": []
+    },
+    "rim_analysis": {
+        "rim_found": false,
+        "rim": null,
+        "frames_sampled": 0,
+        "candidate_count": 0,
+        "cluster_count": 0,
+        "reason": "RIM_NOT_EVALUATED_BECAUSE_BROADCAST_CUT_REMOVED_OUTCOME_VIEW"
+    },
+    "decision": {
+        "result": "UNKNOWN",
+        "confidence": 0.05,
+        "make_evidence": 0.0,
+        "miss_evidence": 0.0,
+        "reason": "BROADCAST_CUT_BEFORE_MAKE_MISS_EVIDENCE",
+        "events": {
+            "near_rim_frames": [],
+            "inside_cylinder_frames": [],
+            "downward_crossing_frames": [],
+            "below_rim_after_near": false,
+            "away_after_near": false,
+            "minimum_center_distance": null
+        }
+    },
+    "v2_findings_from_existing_outputs": {
+        "detection_partB_v2": "Internally usable for real YOLO ball candidates. Orange and shape remain verification only.",
+        "tracking_partB_v1": "Internally consistent authenticated track 244 with 70 real YOLO observations from frame 3090 to 3164.",
+        "trajectory_partB_v1": "CSV/JSON/report are usable and real-only. The rendered trajectory video may need regeneration if it is unreadable.",
+        "shot_detection_partB_v2": "Sound as a shot/no-shot stage. It correctly does not decide make/miss.",
+        "make_miss_partB_v1": "Conservative UNKNOWN result was appropriate, but its post-shot candidate search was too broad and included unrelated orange/Hough combinations after the broadcast cut."
+    },
+    "evidence_contract": {
+        "real_video_only": true,
+        "trajectory_real_observations_only": true,
+        "post_shot_ball_candidates_from_detection_partB_v2_only": true,
+        "orange_creates_ball": false,
+        "motion_creates_ball": false,
+        "interpolation": false,
+        "prediction": false,
+        "kalman": false,
+        "synthetic_points": false,
+        "trajectory_mutation": false,
+        "post_cut_detections_quarantined": true,
+        "conservative_unknown_fallback": true
+    },
+    "video_created": true,
+    "output_files": {
+        "json": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/make_miss_partB_v2.json",
+        "report": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/make_miss_partB_v2_report.txt",
+        "video": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/make_miss_partB_v2.mp4"
+    }
+}

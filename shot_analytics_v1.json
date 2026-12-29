@@ -1,0 +1,44 @@
+{
+  "version": "SHOT_ANALYTICS_V1",
+  "source": {
+    "trajectory_points": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_v69_fixed_points.csv",
+    "trajectory_report": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_v69_fixed_report.txt",
+    "shot_detection": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/shot_detection_v1.json",
+    "make_miss": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/make_miss_v3.json"
+  },
+  "shot": {
+    "detected": true,
+    "result": "MISS",
+    "result_confidence": 0.775
+  },
+  "trajectory": {
+    "trajectory_start_frame": 225,
+    "trajectory_end_frame": 251,
+    "flight_frames": 26,
+    "flight_time_seconds": 1.04,
+    "horizontal_displacement_px": -3.828,
+    "vertical_displacement_px": 130.087,
+    "trajectory_path_length_px": 258.191,
+    "average_speed_px_per_frame": 9.337,
+    "maximum_speed_px_per_frame": 25.44,
+    "point_count": 26,
+    "apex_frame": 235,
+    "apex_time_seconds": 0.4,
+    "contact_frame": 248.571,
+    "contact_time_seconds": 0.9428,
+    "x_rmse_px": 0.795,
+    "y_rmse_px": 4.611,
+    "r2": 0.99216
+  },
+  "contact": {
+    "established": true,
+    "frame": 248.571,
+    "confidence": 0.877
+  },
+  "post_contact": {
+    "identity_authenticated": true,
+    "observations": 14,
+    "authentication_score": 0.647
+  },
+  "overall_confidence": 0.779
+}

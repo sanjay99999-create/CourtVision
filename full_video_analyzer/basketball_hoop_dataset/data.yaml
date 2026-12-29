@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['backboard', 'ball', 'hoop']
+
+roboflow:
+  workspace: sagar-panwar-ada6u
+  project: basketball_image_v2
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sagar-panwar-ada6u/basketball_image_v2/dataset/4

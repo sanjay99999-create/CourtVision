@@ -1,0 +1,40 @@
+{
+    "stage": "COURTVISION_PART_B_SHOT_DETECTION_V2",
+    "input_csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_partB_v1.csv",
+    "input_report": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_partB_v1_report.txt",
+    "real_observations": 70,
+    "shot_detected": true,
+    "confidence": "HIGH",
+    "confidence_score": 0.875,
+    "reason": "AUTHENTICATED_REAL_TRAJECTORY_HAS_RISE_APEX_FALL_PATTERN_WITH_TRAJECTORY_QUALITY_AWARE_CONFIDENCE",
+    "start_frame": 3090,
+    "end_frame": 3164,
+    "apex_frame": 3117,
+    "apex_x": 694.921,
+    "apex_y": 272.202,
+    "rise_px": 92.462,
+    "fall_px": 57.076,
+    "pre_apex_observations": 25,
+    "post_apex_observations": 46,
+    "duration_frames": 74,
+    "direction_reversals": 2,
+    "trajectory_fit": {
+        "y_r2": 0.5474,
+        "y_rmse": 23.955,
+        "x_rmse": 4.667,
+        "fit_quality_score": 0.5,
+        "fit_quality_reason": "WEAK_TO_MODERATE_PARABOLIC_FIT"
+    },
+    "evidence": {
+        "enough_real_points": true,
+        "meaningful_rise": true,
+        "meaningful_fall": true,
+        "internal_apex": true,
+        "stable_direction_pattern": true,
+        "acceptable_frame_gaps": true,
+        "structural_score": 1.0
+    },
+    "make_miss": "UNKNOWN",
+    "synthetic_points": false,
+    "trajectory_mutation": false
+}

@@ -1,0 +1,37 @@
+{
+  "version": "MAKE_MISS_V3",
+  "input": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_v69_fixed_report.txt",
+  "shot_detected": true,
+  "trajectory": {
+    "start": 225,
+    "end": 251,
+    "apex": 235,
+    "contact_frame": 248.571
+  },
+  "rim_contact": {
+    "established": true,
+    "confidence": "HIGH",
+    "decision_score": 0.877
+  },
+  "post_contact": {
+    "identity_authenticated": true,
+    "authentication_score": 0.647,
+    "authenticated_observations": 14,
+    "post_observations": 14,
+    "causal_authenticated": false,
+    "post_ball_observed": false,
+    "post_event_observed": false
+  },
+  "make_miss": {
+    "result": "MISS",
+    "confidence": 0.775,
+    "reason": "AUTHENTICATED_POST_CONTACT_BALL_CONTINUES_DOWNWARD"
+  },
+  "motion": {
+    "total_displacement": 686.2132076972281,
+    "moving_segments": 5,
+    "stationary_segments": 8,
+    "max_step": 279.156174927226
+  },
+  "warnings": []
+}

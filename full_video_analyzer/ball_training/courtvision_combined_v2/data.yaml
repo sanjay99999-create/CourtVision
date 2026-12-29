@@ -1,0 +1,7 @@
+path: /Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/full_video_analyzer/ball_training/courtvision_combined_v2
+train: train/images
+val: valid/images
+test: test/images
+nc: 1
+names:
+- basketball

@@ -1,0 +1,130 @@
+{
+  "version": "V2",
+  "source_report": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_v69_fixed_report.txt",
+  "shot_detected": true,
+  "rim_contact": true,
+  "post_contact_identity": false,
+  "post_ball_observed": true,
+  "post_observation_count": 14,
+  "authenticated_cluster_size": 14,
+  "authentication_score": 0.647,
+  "v69_candidates": 0,
+  "v69_valid_identities": 0,
+  "v69_identity_score": null,
+  "contact_frame": 248.571,
+  "final_confidence": "HIGH",
+  "result": "UNKNOWN",
+  "score": 0.0,
+  "reason": "POST_CONTACT_BALL_NOT_AUTHENTICATED",
+  "release_observable": false,
+  "release_gate": false,
+  "rim_geometry": null,
+  "post_points": [
+    {
+      "frame": 253,
+      "x": 686.8,
+      "y": 220.8,
+      "r": 5.0,
+      "score": 0.59
+    },
+    {
+      "frame": 257,
+      "x": 609.7,
+      "y": 203.1,
+      "r": 6.0,
+      "score": 0.674
+    },
+    {
+      "frame": 258,
+      "x": 609.6,
+      "y": 202.9,
+      "r": 5.8,
+      "score": 0.727
+    },
+    {
+      "frame": 260,
+      "x": 609.9,
+      "y": 202.8,
+      "r": 5.8,
+      "score": 0.723
+    },
+    {
+      "frame": 262,
+      "x": 609.5,
+      "y": 202.7,
+      "r": 6.0,
+      "score": 0.646
+    },
+    {
+      "frame": 264,
+      "x": 610.2,
+      "y": 203.0,
+      "r": 6.5,
+      "score": 0.64
+    },
+    {
+      "frame": 267,
+      "x": 609.8,
+      "y": 202.7,
+      "r": 6.0,
+      "score": 0.639
+    },
+    {
+      "frame": 271,
+      "x": 610.3,
+      "y": 202.9,
+      "r": 6.0,
+      "score": 0.671
+    },
+    {
+      "frame": 273,
+      "x": 609.9,
+      "y": 202.4,
+      "r": 5.5,
+      "score": 0.704
+    },
+    {
+      "frame": 277,
+      "x": 609.9,
+      "y": 202.4,
+      "r": 5.5,
+      "score": 0.717
+    },
+    {
+      "frame": 281,
+      "x": 615.5,
+      "y": 481.5,
+      "r": 5.0,
+      "score": 0.703
+    },
+    {
+      "frame": 283,
+      "x": 635.2,
+      "y": 407.1,
+      "r": 5.5,
+      "score": 0.708
+    },
+    {
+      "frame": 286,
+      "x": 646.5,
+      "y": 625.5,
+      "r": 6.5,
+      "score": 0.716
+    },
+    {
+      "frame": 288,
+      "x": 646.1,
+      "y": 596.6,
+      "r": 6.5,
+      "score": 0.667
+    }
+  ],
+  "decision_details": {
+    "result": "UNKNOWN",
+    "score": 0.0,
+    "reason": "POST_CONTACT_BALL_NOT_AUTHENTICATED"
+  },
+  "authentication_warnings": [
+    "V69_IDENTITY_STATUS_MISSING"
+  ]
+}

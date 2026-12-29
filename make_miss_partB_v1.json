@@ -1,0 +1,48 @@
+{
+    "stage": "COURTVISION_PART_B_MAKE_MISS_V1",
+    "video": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/basketball_partB.mp4",
+    "trajectory_csv": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/trajectory_partB_v1.csv",
+    "shot_detection_json": "/Users/sanjaypabbisetty/Desktop/Self_projects/CourtVision/shot_detection_partB_v2.json",
+    "trajectory_observations": 70,
+    "trajectory_start_frame": 3090,
+    "trajectory_end_frame": 3164,
+    "shot_detected": true,
+    "shot_detection_confidence": 0.875,
+    "result": "UNKNOWN",
+    "confidence": 0.65,
+    "make_evidence": 0.65,
+    "miss_evidence": 0.0,
+    "reason": "POST_SHOT_EVIDENCE_INSUFFICIENT_FOR_CONFIDENT_MAKE_MISS",
+    "post_shot_analysis": {
+        "post_observations": 6636,
+        "rim_candidates_seen": 180,
+        "ball_candidate_frames": 180,
+        "nearest_ball_to_rim": {
+            "frame": 3203,
+            "ball_x": 339.0,
+            "ball_y": 625.0,
+            "ball_radius": 6.0,
+            "rim_x": 339.0,
+            "rim_y": 625.0,
+            "rim_radius": 69.0,
+            "distance": 0.0
+        },
+        "close_rim_observations": 4655,
+        "very_close_rim_observations": 3178,
+        "temporal_span": 179,
+        "downward_after_contact": false,
+        "make_evidence": 0.65,
+        "miss_evidence": 0.0,
+        "result": "UNKNOWN",
+        "confidence": 0.65,
+        "reason": "POST_SHOT_EVIDENCE_INSUFFICIENT_FOR_CONFIDENT_MAKE_MISS"
+    },
+    "evidence_contract": {
+        "real_video_only": true,
+        "synthetic_points": false,
+        "interpolation": false,
+        "prediction": false,
+        "kalman": false,
+        "trajectory_mutation": false
+    }
+}
