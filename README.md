@@ -212,6 +212,38 @@ CourtVision aims to bridge the gap between raw basketball footage and meaningful
 
 The ultimate ambition is a system that can take a basketball game recording as input and automatically produce an analytical breakdown of the game — including what happened, where it happened, how the ball and players moved, and what the resulting statistics reveal.
 
+### Additional Game Analytics
+
+CourtVision also aims to provide additional statistics that offer a deeper understanding of team performance and game progression.
+
+**Shooting Analytics**
+- Points scored by court zone.
+- Paint points.
+- Mid-range and three-point attempts.
+- Corner-three attempts.
+- Shot distribution by court zone.
+- Made shots by shooting zone.
+
+**Rebounding Analytics**
+- Rebound locations.
+- Offensive and defensive rebound percentages.
+- Second-chance points.
+
+**Game Flow Analytics**
+- Largest lead for each team.
+- Time spent leading, trailing and tied.
+- Scoring runs.
+- Points scored by quarter.
+- Quarter-by-quarter scoring differential.
+
+**Player Movement Analytics**
+- Estimated distance covered.
+- Average movement speed.
+- Court-zone occupancy.
+- Player movement heatmaps.
+
+These additional metrics should be calculated from validated video events and tracking data wherever possible. Metrics requiring information that cannot reliably be extracted from footage should be clearly identified as estimates or left unavailable.
+
 **From watching the game to understanding the game.**
 
 That's the vision behind CourtVision.
