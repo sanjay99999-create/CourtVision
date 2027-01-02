@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "courtvision"
+version = "1.0.0"
+description = "Basketball video analytics: detection, tracking, shot/rebound events, statistics and reports"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "opencv-python>=4.9",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+yolo = ["ultralytics>=8.3", "torch>=2.2", "torchvision>=0.17"]
+video = ["imageio-ffmpeg>=0.5"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+courtvision = "courtvision.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["courtvision*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: end-to-end tests that render and analyse a synthetic video"]
+
+[tool.ruff.lint]
+# Pyflakes, syntax errors and bugbear. B905 (zip without strict=) is not used:
+# the zips pair arrays built together.
+select = ["F", "E9", "B"]
+ignore = ["B905"]

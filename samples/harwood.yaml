@@ -1,0 +1,22 @@
+# Validation run on CC BY 4.0 footage: "Boys Varsity Basketball v. Harwood - January 22, 2026",
+# Hardwick Community Television (HCTV), via Wikimedia Commons. Local testing only.
+models:
+  person: models/yolo11n_openvino_model   # COCO YOLO11n exported to OpenVINO (Intel iGPU)
+  ball: auto                              # no custom checkpoint here -> COCO sports ball + verification
+  hoop: none                              # no hoop checkpoint here -> manual hoop seeds below
+  device: "intel:gpu"   # Intel iGPU via OpenVINO (newer Ultralytics also accept "xpu")
+  imgsz: 1280
+  ball_conf: 0.01
+  person_conf: 0.20
+detection:
+  ball_stride: 2
+  person_stride: 2
+court:
+  standard: nfhs
+teams:
+  names: {A: Hazen, B: Harwood}
+hoop:
+  # Rim + net boxes read off zoomed frames (left hoop at clip 118 s, right hoop at clip 370 s).
+  seeds:
+    - {frame: 7080, box: [258, 100, 276, 123]}
+    - {frame: 22200, box: [502, 209, 526, 238]}

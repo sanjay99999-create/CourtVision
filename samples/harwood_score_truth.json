@@ -1,0 +1,22 @@
+{
+  "source": "On-screen score bug of samples/harwood_game.mp4 (clip of 'Boys Varsity Basketball v. Harwood - January 22, 2026', CC BY 4.0 HCTV), sampled every 5 s",
+  "clip_offset_in_original_s": 470,
+  "teams": {"A": "Hazen (white)", "B": "Harwood / Guest (black)"},
+  "score_changes": [
+    {"window_s": [115, 120], "team": "A", "points": 2, "score": [2, 0]},
+    {"window_s": [135, 140], "team": "B", "points": 2, "score": [2, 2]},
+    {"window_s": [150, 155], "team": "B", "points": 2, "score": [2, 4]},
+    {"window_s": [260, 265], "team": "A", "points": 2, "score": [4, 4]},
+    {"window_s": [300, 305], "team": "A", "points": 2, "score": [6, 4]},
+    {"window_s": [320, 325], "team": "A", "points": 2, "score": [8, 4]},
+    {"window_s": [355, 360], "team": "A", "points": 2, "score": [10, 4]},
+    {"window_s": [425, 430], "team": "B", "points": 3, "score": [10, 7]},
+    {"window_s": [445, 450], "team": "A", "points": 2, "score": [12, 7]},
+    {"window_s": [535, 540], "team": "A", "points": 1, "score": [13, 7], "note": "free throw"},
+    {"window_s": [565, 570], "team": "A", "points": 2, "score": [15, 7]},
+    {"window_s": [615, 620], "team": "B", "points": 2, "score": [15, 9]},
+    {"window_s": [620, 625], "team": "A", "points": 2, "score": [17, 9]}
+  ],
+  "final_score": {"A": 17, "B": 9},
+  "notes": "The bug is updated manually, typically a few seconds after the basket. +2 changes may occasionally be two free throws."
+}

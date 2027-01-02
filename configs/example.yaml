@@ -1,0 +1,49 @@
+# CourtVision example configuration. Every key is optional; defaults live in courtvision/config.py.
+# Use with:  courtvision analyze game.mp4 --config configs/example.yaml
+
+models:
+  ball: auto          # auto | none | path. auto = models/ball.pt, else the project's AUTO ball checkpoint,
+                      #   else COCO 'sports ball' + orange/shape verification (weak on small balls)
+  hoop: auto          # auto | none | path. auto = models/hoop.pt, else full_video_analyzer/runs/detect/train-2
+  person: auto        # auto = models/yolo11n.pt (downloaded on first use)
+  device: cpu         # cpu | cuda | cuda:0 | mps | intel:gpu (OpenVINO models on Intel iGPU)
+  imgsz: 960          # larger (1280) helps small, distant balls at a speed cost
+  ball_conf: 0.05     # keep low: the ball tracker filters weak candidates by motion consistency
+  person_conf: 0.20
+  hoop_conf: 0.20
+
+detection:
+  ball_stride: 1      # run ball/person detection every N frames (2 is fine at 50-60 fps)
+  person_stride: 1
+  hoop_stride: 3      # hoops are static per camera; registration fills the gaps
+
+camera:
+  registration: true  # needed for panning cameras: one hoop/court location covers every frame
+  link_references: true   # re-join camera references started after fast pans/zooms (cached post-step)
+
+court:
+  standard: nba       # nba | fiba | ncaa | nfhs (US high school)
+  calibration: null   # path to a calibration JSON from `courtvision calibrate`
+
+hoop:
+  seeds: []           # manual hoop boxes if no hoop model: [{frame: 1200, box: [x1, y1, x2, y2]}] (rim + net)
+  seed_match_step_s: 0.25   # seeds are re-found by image matching this often
+  seed_max_gap_s: 5.0       # frames take the hoop from the nearest sighting within this time
+
+ball:
+  motion_candidates: "off"  # "on" adds camera-compensated motion candidates for a ball in flight (slow, experimental)
+
+teams:
+  names: {A: Home, B: Away}   # Team A = the lighter jersey colour unless `colors` is given
+  colors: {}                  # optional reference jersey colours, e.g. {A: "#ffffff", B: "#1d1d1d"}
+
+game:
+  periods: []         # e.g. [{name: Q1, start: 0, end: 900}, {name: Q2, start: 900, end: 1800}] (video seconds)
+  initial_score: {}   # score at the start of the analysed window, e.g. {A: 10, B: 7}
+  unknown_shot_value: 2
+  min_run_points: 6
+
+output:
+  annotated_video: true
+  video_scale: 1.0
+  shot_clips: false   # short review clip per shot attempt

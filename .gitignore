@@ -17,3 +17,12 @@ runs/
 outputs/
 temp/
 .DS_Store
+samples/*
+!samples/harwood.yaml
+!samples/harwood_score_truth.json
+results/
+*_openvino_model/
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+models/
